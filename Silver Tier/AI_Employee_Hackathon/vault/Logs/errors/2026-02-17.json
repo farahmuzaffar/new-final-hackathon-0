@@ -1,0 +1,109 @@
+{
+  "date": "2026-02-17",
+  "entries": [
+    {
+      "timestamp": "2026-02-17T15:54:14Z",
+      "correlation_id": "de8828d5-5e51-4a28-a095-25f205b3e132",
+      "actor": "linkedin_watcher",
+      "action_type": "error",
+      "target": "linkedin",
+      "error": "session_login_required",
+      "details": {
+        "consecutive_errors": 0,
+        "dev_mode": true
+      },
+      "result": "failure"
+    },
+    {
+      "timestamp": "2026-02-17T15:54:27Z",
+      "correlation_id": "a6fbd4d0-d513-4482-90c0-22317a978b6c",
+      "actor": "linkedin_watcher",
+      "action_type": "error",
+      "target": "linkedin",
+      "error": "session_login_required",
+      "details": {
+        "consecutive_errors": 0,
+        "dev_mode": true
+      },
+      "result": "failure"
+    },
+    {
+      "timestamp": "2026-02-17T15:54:51Z",
+      "correlation_id": "4a027692-6144-4198-b61b-7f36a8488543",
+      "actor": "linkedin_watcher",
+      "action_type": "error",
+      "target": "linkedin",
+      "error": "session_login_required",
+      "details": {
+        "consecutive_errors": 0,
+        "dev_mode": true
+      },
+      "result": "failure"
+    },
+    {
+      "timestamp": "2026-02-17T15:55:04Z",
+      "correlation_id": "683bb389-d273-4b1e-82eb-fcd2f2decae4",
+      "actor": "linkedin_watcher",
+      "action_type": "error",
+      "target": "linkedin",
+      "error": "session_login_required",
+      "details": {
+        "consecutive_errors": 0,
+        "dev_mode": true
+      },
+      "result": "failure"
+    },
+    {
+      "timestamp": "2026-02-17T15:55:34Z",
+      "correlation_id": "b2c68a44-92ad-4162-ad65-7bd87f7b5050",
+      "actor": "linkedin_watcher",
+      "action_type": "error",
+      "target": "linkedin",
+      "error": "session_login_required",
+      "details": {
+        "consecutive_errors": 0,
+        "dev_mode": true
+      },
+      "result": "failure"
+    },
+    {
+      "timestamp": "2026-02-17T15:55:48Z",
+      "correlation_id": "9cbccc6e-c951-4682-87c6-8eee30813e85",
+      "actor": "linkedin_watcher",
+      "action_type": "error",
+      "target": "linkedin",
+      "error": "session_login_required",
+      "details": {
+        "consecutive_errors": 0,
+        "dev_mode": true
+      },
+      "result": "failure"
+    },
+    {
+      "timestamp": "2026-02-17T16:01:17Z",
+      "correlation_id": "23cf1559-6e5b-4842-b10b-4506c4b52691",
+      "actor": "linkedin_watcher",
+      "action_type": "error",
+      "target": "linkedin",
+      "error": "session_login_required",
+      "details": {
+        "consecutive_errors": 0,
+        "dev_mode": true
+      },
+      "result": "failure"
+    },
+    {
+      "timestamp": "2026-02-17T16:01:30Z",
+      "correlation_id": "7e552b43-5974-4b1a-bc79-e90487c93d59",
+      "actor": "linkedin_watcher",
+      "action_type": "error",
+      "target": "linkedin",
+      "error": "session_login_required",
+      "details": {
+        "consecutive_errors": 0,
+        "dev_mode": true
+      },
+      "result": "failure"
+    }
+  ]
+}

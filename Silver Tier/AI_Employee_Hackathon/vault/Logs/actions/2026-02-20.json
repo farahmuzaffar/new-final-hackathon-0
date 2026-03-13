@@ -1,0 +1,655 @@
+{
+  "date": "2026-02-20",
+  "entries": [
+    {
+      "timestamp": "2026-02-20T14:24:48Z",
+      "correlation_id": "ab45ecef-6bce-4b32-aa83-b9b3dc10f45a",
+      "actor": "orchestrator",
+      "action_type": "orchestrator_start",
+      "target": "orchestrator",
+      "result": "success",
+      "parameters": {
+        "details": "DEV_MODE=False",
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-02-20T14:24:51Z",
+      "correlation_id": "e7357d42-125e-4997-94b8-f60323ea3186",
+      "actor": "action_executor",
+      "action_type": "action_failed",
+      "target": "LINKEDIN_POST_test_20260213.md",
+      "result": "failure",
+      "parameters": {
+        "details": "LinkedIn posting is not yet implemented",
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-02-20T14:25:21Z",
+      "correlation_id": "2345c131-860b-4205-ac57-101c6175816c",
+      "actor": "action_executor",
+      "action_type": "action_failed",
+      "target": "LINKEDIN_POST_test_20260213.md",
+      "result": "failure",
+      "parameters": {
+        "details": "LinkedIn posting is not yet implemented",
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-02-20T14:25:51Z",
+      "correlation_id": "bdd0ff30-37f6-470f-b99e-e460bea13c5c",
+      "actor": "action_executor",
+      "action_type": "action_failed",
+      "target": "LINKEDIN_POST_test_20260213.md",
+      "result": "failure",
+      "parameters": {
+        "details": "LinkedIn posting is not yet implemented",
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-02-20T14:26:21Z",
+      "correlation_id": "2b008430-fc90-4696-abf9-221d1de11373",
+      "actor": "action_executor",
+      "action_type": "action_failed",
+      "target": "LINKEDIN_POST_test_20260213.md",
+      "result": "failure",
+      "parameters": {
+        "details": "LinkedIn posting is not yet implemented",
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-02-20T14:26:51Z",
+      "correlation_id": "341bd318-0f22-40f4-b4f7-59943fbaf2ee",
+      "actor": "action_executor",
+      "action_type": "action_failed",
+      "target": "LINKEDIN_POST_test_20260213.md",
+      "result": "failure",
+      "parameters": {
+        "details": "LinkedIn posting is not yet implemented",
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-02-20T14:27:21Z",
+      "correlation_id": "6a78aaa3-4085-449f-906a-22713beb7f49",
+      "actor": "action_executor",
+      "action_type": "action_failed",
+      "target": "LINKEDIN_POST_test_20260213.md",
+      "result": "failure",
+      "parameters": {
+        "details": "LinkedIn posting is not yet implemented",
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-02-20T14:27:51Z",
+      "correlation_id": "d2003e25-8ec2-4cf0-bde4-de6baae9811c",
+      "actor": "action_executor",
+      "action_type": "action_failed",
+      "target": "LINKEDIN_POST_test_20260213.md",
+      "result": "failure",
+      "parameters": {
+        "details": "LinkedIn posting is not yet implemented",
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-02-20T14:28:21Z",
+      "correlation_id": "969322dc-7b71-43a0-986f-68a7f28bfd8b",
+      "actor": "action_executor",
+      "action_type": "action_failed",
+      "target": "LINKEDIN_POST_test_20260213.md",
+      "result": "failure",
+      "parameters": {
+        "details": "LinkedIn posting is not yet implemented",
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-02-20T14:28:51Z",
+      "correlation_id": "424fd95a-ca91-4272-8d2d-062f9a2f6efb",
+      "actor": "action_executor",
+      "action_type": "action_failed",
+      "target": "LINKEDIN_POST_test_20260213.md",
+      "result": "failure",
+      "parameters": {
+        "details": "LinkedIn posting is not yet implemented",
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-02-20T14:29:21Z",
+      "correlation_id": "0a8caefc-df4d-4428-9d6e-b64969774957",
+      "actor": "action_executor",
+      "action_type": "action_failed",
+      "target": "LINKEDIN_POST_test_20260213.md",
+      "result": "failure",
+      "parameters": {
+        "details": "LinkedIn posting is not yet implemented",
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-02-20T14:29:24Z",
+      "correlation_id": "9ffbd3cc-c0bf-491b-8ec0-1e7d8861bfa7",
+      "actor": "watchdog",
+      "action_type": "watcher_crash",
+      "target": "WhatsApp",
+      "result": "failure",
+      "parameters": {
+        "restart_count": 1,
+        "max_restarts": 3,
+        "details": "Page.wait_for_selector: Target page, context or browser has been closed\nCall log:\n  - waiting for locator(\"div[data-testid=\\\"chat-list\\\"], div[aria-label=\\\"Chat list\\\"], #pane-side, div[role=\\\"listite"
+      }
+    },
+    {
+      "timestamp": "2026-02-20T14:29:24Z",
+      "correlation_id": "3b9500e1-252d-4f27-8162-587c9d0de45d",
+      "actor": "watchdog",
+      "action_type": "watcher_restart",
+      "target": "WhatsApp",
+      "result": "success",
+      "parameters": {
+        "restart_count": 1,
+        "max_restarts": 3,
+        "details": "Restart 1/3, backoff 2s"
+      }
+    },
+    {
+      "timestamp": "2026-02-20T14:29:51Z",
+      "correlation_id": "9e91be47-b35b-45c8-b099-aae7fdec350d",
+      "actor": "action_executor",
+      "action_type": "action_failed",
+      "target": "LINKEDIN_POST_test_20260213.md",
+      "result": "failure",
+      "parameters": {
+        "details": "LinkedIn posting is not yet implemented",
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-02-20T14:30:21Z",
+      "correlation_id": "42276a78-2994-4712-8aad-9c88e2840247",
+      "actor": "action_executor",
+      "action_type": "action_failed",
+      "target": "LINKEDIN_POST_test_20260213.md",
+      "result": "failure",
+      "parameters": {
+        "details": "LinkedIn posting is not yet implemented",
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-02-20T14:30:51Z",
+      "correlation_id": "bf2212eb-0aa1-41f7-9fc9-833617dcfe41",
+      "actor": "action_executor",
+      "action_type": "action_failed",
+      "target": "LINKEDIN_POST_test_20260213.md",
+      "result": "failure",
+      "parameters": {
+        "details": "LinkedIn posting is not yet implemented",
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-02-20T14:30:56Z",
+      "correlation_id": "83eba906-33e5-4030-bb40-3d2dfd7691e7",
+      "actor": "watchdog",
+      "action_type": "watcher_crash",
+      "target": "WhatsApp",
+      "result": "failure",
+      "parameters": {
+        "restart_count": 2,
+        "max_restarts": 3,
+        "details": "Page.wait_for_selector: Target page, context or browser has been closed\nCall log:\n  - waiting for locator(\"div[data-testid=\\\"chat-list\\\"], div[aria-label=\\\"Chat list\\\"], #pane-side, div[role=\\\"listite"
+      }
+    },
+    {
+      "timestamp": "2026-02-20T14:30:56Z",
+      "correlation_id": "99eed766-5929-48ab-8f40-4503ef4d33ec",
+      "actor": "watchdog",
+      "action_type": "watcher_restart",
+      "target": "WhatsApp",
+      "result": "success",
+      "parameters": {
+        "restart_count": 2,
+        "max_restarts": 3,
+        "details": "Restart 2/3, backoff 4s"
+      }
+    },
+    {
+      "timestamp": "2026-02-20T14:31:21Z",
+      "correlation_id": "44645396-c64e-4f52-96cb-d33474a87062",
+      "actor": "action_executor",
+      "action_type": "action_failed",
+      "target": "LINKEDIN_POST_test_20260213.md",
+      "result": "failure",
+      "parameters": {
+        "details": "LinkedIn posting is not yet implemented",
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-02-20T14:31:51Z",
+      "correlation_id": "78529777-408a-4f1f-b59e-ce3e67a8bcbb",
+      "actor": "action_executor",
+      "action_type": "action_failed",
+      "target": "LINKEDIN_POST_test_20260213.md",
+      "result": "failure",
+      "parameters": {
+        "details": "LinkedIn posting is not yet implemented",
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-02-20T14:31:55Z",
+      "correlation_id": "fb4620ac-38ee-435c-a2a2-4b64b3734995",
+      "actor": "watchdog",
+      "action_type": "watcher_stop",
+      "target": "Gmail",
+      "result": "success",
+      "parameters": {
+        "restart_count": 0,
+        "max_restarts": 3,
+        "details": "Graceful shutdown"
+      }
+    },
+    {
+      "timestamp": "2026-02-20T14:31:55Z",
+      "correlation_id": "5b230a08-3d8b-495e-948e-3793d415c651",
+      "actor": "watchdog",
+      "action_type": "watcher_stop",
+      "target": "WhatsApp",
+      "result": "success",
+      "parameters": {
+        "restart_count": 2,
+        "max_restarts": 3,
+        "details": "Graceful shutdown"
+      }
+    },
+    {
+      "timestamp": "2026-02-20T14:31:55Z",
+      "correlation_id": "ca65e55c-fe94-4b20-9eb2-6cb9163df171",
+      "actor": "watchdog",
+      "action_type": "watcher_stop",
+      "target": "LinkedIn",
+      "result": "success",
+      "parameters": {
+        "restart_count": 0,
+        "max_restarts": 3,
+        "details": "Graceful shutdown"
+      }
+    },
+    {
+      "timestamp": "2026-02-20T14:31:55Z",
+      "correlation_id": "7ecf27c7-1411-45e8-82e4-0fb777349684",
+      "actor": "orchestrator",
+      "action_type": "orchestrator_stop",
+      "target": "orchestrator",
+      "result": "success",
+      "parameters": {
+        "details": "Graceful shutdown",
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-02-20T14:46:00Z",
+      "correlation_id": "35faf586-d51f-4d51-ac2f-0b40a045c388",
+      "actor": "orchestrator",
+      "action_type": "orchestrator_start",
+      "target": "orchestrator",
+      "result": "success",
+      "parameters": {
+        "details": "DEV_MODE=False",
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-02-20T14:46:01Z",
+      "correlation_id": "6f9dd533-5a82-4435-bb18-77e62928ac1c",
+      "actor": "action_executor",
+      "action_type": "action_failed",
+      "target": "LINKEDIN_POST_test_20260213.md",
+      "result": "failure",
+      "parameters": {
+        "details": "LinkedIn posting is not yet implemented",
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-02-20T14:46:03Z",
+      "correlation_id": "863b63ce-de68-40f1-8351-ae9d274661eb",
+      "actor": "gmail_watcher",
+      "action_type": "email_processed",
+      "target": "email-test-mail-20260220T144603.md",
+      "result": "success",
+      "parameters": {
+        "message_id": "19c7b80c053c2f76",
+        "subject": "Test mail",
+        "priority": "low",
+        "dry_run": false,
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-02-20T14:46:03Z",
+      "correlation_id": "4fae27c8-e83f-4656-ab26-48477c94be56",
+      "actor": "gmail_watcher",
+      "action_type": "email_processed",
+      "target": "email-helo-20260220T144603.md",
+      "result": "success",
+      "parameters": {
+        "message_id": "19c7b800cff1e4a8",
+        "subject": "Helo",
+        "priority": "low",
+        "dry_run": false,
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-02-20T14:46:03Z",
+      "correlation_id": "0eca2a32-2bf6-484e-aa61-e6bd78e0140b",
+      "actor": "gmail_watcher",
+      "action_type": "email_processed",
+      "target": "email--20260220T144603.md",
+      "result": "success",
+      "parameters": {
+        "message_id": "19c7b7f8fc39b0e2",
+        "subject": "",
+        "priority": "low",
+        "dry_run": false,
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-02-20T14:46:31Z",
+      "correlation_id": "8b7090b7-f380-4621-9872-09e2012aca84",
+      "actor": "action_executor",
+      "action_type": "action_failed",
+      "target": "LINKEDIN_POST_test_20260213.md",
+      "result": "failure",
+      "parameters": {
+        "details": "LinkedIn posting is not yet implemented",
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-02-20T14:47:01Z",
+      "correlation_id": "322049bd-20d2-4b3e-8280-608381829d64",
+      "actor": "action_executor",
+      "action_type": "action_failed",
+      "target": "LINKEDIN_POST_test_20260213.md",
+      "result": "failure",
+      "parameters": {
+        "details": "LinkedIn posting is not yet implemented",
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-02-20T14:47:31Z",
+      "correlation_id": "a2228df1-ab25-47d0-be4e-5bd16cc369f4",
+      "actor": "action_executor",
+      "action_type": "action_failed",
+      "target": "LINKEDIN_POST_test_20260213.md",
+      "result": "failure",
+      "parameters": {
+        "details": "LinkedIn posting is not yet implemented",
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-02-20T14:48:01Z",
+      "correlation_id": "208dce7d-4fb1-41f3-bae4-221d23d513c4",
+      "actor": "action_executor",
+      "action_type": "action_failed",
+      "target": "LINKEDIN_POST_test_20260213.md",
+      "result": "failure",
+      "parameters": {
+        "details": "LinkedIn posting is not yet implemented",
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-02-20T14:48:31Z",
+      "correlation_id": "e1d51fcf-b105-4623-8310-57a8c87007ac",
+      "actor": "action_executor",
+      "action_type": "action_failed",
+      "target": "LINKEDIN_POST_test_20260213.md",
+      "result": "failure",
+      "parameters": {
+        "details": "LinkedIn posting is not yet implemented",
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-02-20T14:48:38Z",
+      "correlation_id": "576bdfd3-250f-4737-bc36-971e83a34e50",
+      "actor": "watchdog",
+      "action_type": "watcher_stop",
+      "target": "Gmail",
+      "result": "success",
+      "parameters": {
+        "restart_count": 0,
+        "max_restarts": 3,
+        "details": "Graceful shutdown"
+      }
+    },
+    {
+      "timestamp": "2026-02-20T14:48:38Z",
+      "correlation_id": "6571a6bd-5ef2-49cf-9b02-3849fc5aa6ce",
+      "actor": "watchdog",
+      "action_type": "watcher_stop",
+      "target": "WhatsApp",
+      "result": "success",
+      "parameters": {
+        "restart_count": 0,
+        "max_restarts": 3,
+        "details": "Graceful shutdown"
+      }
+    },
+    {
+      "timestamp": "2026-02-20T14:48:38Z",
+      "correlation_id": "5f72d250-3333-453c-a320-0271b50797a5",
+      "actor": "watchdog",
+      "action_type": "watcher_stop",
+      "target": "LinkedIn",
+      "result": "success",
+      "parameters": {
+        "restart_count": 0,
+        "max_restarts": 3,
+        "details": "Graceful shutdown"
+      }
+    },
+    {
+      "timestamp": "2026-02-20T14:48:38Z",
+      "correlation_id": "3f81d932-ac32-4f58-843c-a2e9ed7bb16c",
+      "actor": "orchestrator",
+      "action_type": "orchestrator_stop",
+      "target": "orchestrator",
+      "result": "success",
+      "parameters": {
+        "details": "Graceful shutdown",
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-02-20T14:48:44Z",
+      "correlation_id": "175221f9-3469-46e4-8944-cfc5763daf2d",
+      "actor": "orchestrator",
+      "action_type": "orchestrator_start",
+      "target": "orchestrator",
+      "result": "success",
+      "parameters": {
+        "details": "DEV_MODE=False",
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-02-20T14:48:45Z",
+      "correlation_id": "6de55bd0-c9ab-433c-baa8-9717ff5088d9",
+      "actor": "action_executor",
+      "action_type": "action_failed",
+      "target": "LINKEDIN_POST_test_20260213.md",
+      "result": "failure",
+      "parameters": {
+        "details": "LinkedIn posting is not yet implemented",
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-02-20T14:49:15Z",
+      "correlation_id": "003955b6-d550-4c7b-83ef-dad480e09e44",
+      "actor": "action_executor",
+      "action_type": "action_failed",
+      "target": "LINKEDIN_POST_test_20260213.md",
+      "result": "failure",
+      "parameters": {
+        "details": "LinkedIn posting is not yet implemented",
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-02-20T14:49:45Z",
+      "correlation_id": "b205e26c-56f5-4c4a-be47-63c1ba8a9e52",
+      "actor": "action_executor",
+      "action_type": "action_failed",
+      "target": "LINKEDIN_POST_test_20260213.md",
+      "result": "failure",
+      "parameters": {
+        "details": "LinkedIn posting is not yet implemented",
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-02-20T14:49:49Z",
+      "correlation_id": "aae64fd2-b796-473e-9653-0dde7d3fe7ec",
+      "actor": "linkedin_watcher",
+      "action_type": "linkedin_processed",
+      "target": "LINKEDIN_focused_20260220T144949.md",
+      "result": "success",
+      "parameters": {
+        "item_type": "message",
+        "sender": "Focused",
+        "priority": "medium",
+        "matched_keyword": "job",
+        "dry_run": false,
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-02-20T14:50:15Z",
+      "correlation_id": "1f7c0db6-eba9-47fd-8ebc-3d28cf1350e7",
+      "actor": "action_executor",
+      "action_type": "action_failed",
+      "target": "LINKEDIN_POST_test_20260213.md",
+      "result": "failure",
+      "parameters": {
+        "details": "LinkedIn posting is not yet implemented",
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-02-20T14:50:45Z",
+      "correlation_id": "09c5d71c-e175-42fe-9d0b-afbe54cbdec7",
+      "actor": "action_executor",
+      "action_type": "action_failed",
+      "target": "LINKEDIN_POST_test_20260213.md",
+      "result": "failure",
+      "parameters": {
+        "details": "LinkedIn posting is not yet implemented",
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-02-20T14:51:15Z",
+      "correlation_id": "eaeba8f9-6095-43af-a5da-e43de7b3fa85",
+      "actor": "action_executor",
+      "action_type": "action_failed",
+      "target": "LINKEDIN_POST_test_20260213.md",
+      "result": "failure",
+      "parameters": {
+        "details": "LinkedIn posting is not yet implemented",
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-02-20T14:51:45Z",
+      "correlation_id": "6f82f1ad-3bb3-4480-85fb-69e404c5a4c8",
+      "actor": "action_executor",
+      "action_type": "action_failed",
+      "target": "LINKEDIN_POST_test_20260213.md",
+      "result": "failure",
+      "parameters": {
+        "details": "LinkedIn posting is not yet implemented",
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-02-20T14:52:15Z",
+      "correlation_id": "68e7815a-8be1-49b1-ba14-24c7cd996d4e",
+      "actor": "action_executor",
+      "action_type": "action_failed",
+      "target": "LINKEDIN_POST_test_20260213.md",
+      "result": "failure",
+      "parameters": {
+        "details": "LinkedIn posting is not yet implemented",
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-02-20T14:52:30Z",
+      "correlation_id": "637a690d-1711-474a-aa36-0608ea1db40f",
+      "actor": "watchdog",
+      "action_type": "watcher_stop",
+      "target": "Gmail",
+      "result": "success",
+      "parameters": {
+        "restart_count": 0,
+        "max_restarts": 3,
+        "details": "Graceful shutdown"
+      }
+    },
+    {
+      "timestamp": "2026-02-20T14:52:30Z",
+      "correlation_id": "cf080c63-eac6-4148-adac-8d64f2f47727",
+      "actor": "watchdog",
+      "action_type": "watcher_stop",
+      "target": "WhatsApp",
+      "result": "success",
+      "parameters": {
+        "restart_count": 0,
+        "max_restarts": 3,
+        "details": "Graceful shutdown"
+      }
+    },
+    {
+      "timestamp": "2026-02-20T14:52:30Z",
+      "correlation_id": "7d75042c-2966-4eaf-a5b5-596920d51b33",
+      "actor": "watchdog",
+      "action_type": "watcher_stop",
+      "target": "LinkedIn",
+      "result": "success",
+      "parameters": {
+        "restart_count": 0,
+        "max_restarts": 3,
+        "details": "Graceful shutdown"
+      }
+    },
+    {
+      "timestamp": "2026-02-20T14:52:30Z",
+      "correlation_id": "537c9aec-6b79-4dec-bb96-bbd359991cdf",
+      "actor": "orchestrator",
+      "action_type": "orchestrator_stop",
+      "target": "orchestrator",
+      "result": "success",
+      "parameters": {
+        "details": "Graceful shutdown",
+        "dev_mode": false
+      }
+    }
+  ]
+}

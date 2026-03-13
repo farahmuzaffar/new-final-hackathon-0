@@ -1,0 +1,31 @@
+{
+  "date": "2026-02-18",
+  "entries": [
+    {
+      "timestamp": "2026-02-18T13:26:25Z",
+      "correlation_id": "001c63be-3cb9-42d2-b4f3-aaf9835efa40",
+      "actor": "linkedin_watcher",
+      "action_type": "error",
+      "target": "linkedin",
+      "error": "session_login_required",
+      "details": {
+        "consecutive_errors": 0,
+        "dev_mode": false
+      },
+      "result": "failure"
+    },
+    {
+      "timestamp": "2026-02-18T13:26:37Z",
+      "correlation_id": "6d2231ec-cce0-45a1-b66e-749e4af989a0",
+      "actor": "linkedin_watcher",
+      "action_type": "error",
+      "target": "linkedin",
+      "error": "session_login_required",
+      "details": {
+        "consecutive_errors": 0,
+        "dev_mode": false
+      },
+      "result": "failure"
+    }
+  ]
+}

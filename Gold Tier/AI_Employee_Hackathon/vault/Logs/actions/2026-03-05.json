@@ -1,0 +1,265 @@
+{
+  "date": "2026-03-05",
+  "entries": [
+    {
+      "timestamp": "2026-03-05T16:18:09Z",
+      "correlation_id": "36db1373-aa23-4d0d-adf7-eaa85e99e22d",
+      "actor": "orchestrator",
+      "action_type": "orchestrator_start",
+      "target": "orchestrator",
+      "result": "success",
+      "parameters": {
+        "details": "DEV_MODE=False",
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-03-05T16:18:09Z",
+      "actor": "briefing-generator",
+      "action_type": "briefing_skipped",
+      "target": "vault/Briefings/",
+      "result": "success",
+      "details": "Briefing not due (wrong day, early time, or already generated today)"
+    },
+    {
+      "timestamp": "2026-03-05T16:18:16Z",
+      "correlation_id": "fa67db21-f018-4bd0-bc23-4a61c52a82c1",
+      "actor": "action_executor",
+      "action_type": "action_failed",
+      "target": "ODOO_INVOICE_TEMPLATE.md",
+      "result": "failure",
+      "parameters": {
+        "details": "Odoo authentication failed — check ODOO_USERNAME and ODOO_API_KEY",
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-03-05T16:18:46Z",
+      "correlation_id": "279a2b46-9811-44c1-b8f8-1e132082be32",
+      "actor": "action_executor",
+      "action_type": "action_failed",
+      "target": "ODOO_INVOICE_TEMPLATE.md",
+      "result": "failure",
+      "parameters": {
+        "details": "Odoo authentication failed — check ODOO_USERNAME and ODOO_API_KEY",
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-03-05T16:18:47Z",
+      "correlation_id": "62a07609-cad0-42a8-adc0-5d286f14e5cc",
+      "actor": "watchdog",
+      "action_type": "watcher_crash",
+      "target": "WhatsApp",
+      "result": "failure",
+      "parameters": {
+        "restart_count": 1,
+        "max_restarts": 3,
+        "details": "Page.wait_for_selector: Target page, context or browser has been closed\nCall log:\n  - waiting for locator(\"div[data-testid=\\\"chat-list\\\"], div[aria-label=\\\"Chat list\\\"], #pane-side, div[role=\\\"listite"
+      }
+    },
+    {
+      "timestamp": "2026-03-05T16:18:47Z",
+      "correlation_id": "cf80d7c6-6df9-48aa-a000-0e9630e40c08",
+      "actor": "watchdog",
+      "action_type": "watcher_restart",
+      "target": "WhatsApp",
+      "result": "success",
+      "parameters": {
+        "restart_count": 1,
+        "max_restarts": 3,
+        "details": "Restart 1/3, backoff 2s"
+      }
+    },
+    {
+      "timestamp": "2026-03-05T16:18:58Z",
+      "correlation_id": "38aa81a4-f708-4d49-b50a-a0ebc5b2c17d",
+      "actor": "watchdog",
+      "action_type": "watcher_crash",
+      "target": "WhatsApp",
+      "result": "failure",
+      "parameters": {
+        "restart_count": 2,
+        "max_restarts": 3,
+        "details": "Page.wait_for_selector: Target page, context or browser has been closed\nCall log:\n  - waiting for locator(\"div[data-testid=\\\"chat-list\\\"], div[aria-label=\\\"Chat list\\\"], #pane-side, div[role=\\\"listite"
+      }
+    },
+    {
+      "timestamp": "2026-03-05T16:18:58Z",
+      "correlation_id": "4c738db4-f367-46c9-abdc-54f6fb4d695d",
+      "actor": "watchdog",
+      "action_type": "watcher_restart",
+      "target": "WhatsApp",
+      "result": "success",
+      "parameters": {
+        "restart_count": 2,
+        "max_restarts": 3,
+        "details": "Restart 2/3, backoff 4s"
+      }
+    },
+    {
+      "timestamp": "2026-03-05T16:19:16Z",
+      "correlation_id": "0170f933-e7a9-47b9-a5db-eea5cd80448e",
+      "actor": "action_executor",
+      "action_type": "action_failed",
+      "target": "ODOO_INVOICE_TEMPLATE.md",
+      "result": "failure",
+      "parameters": {
+        "details": "Odoo authentication failed — check ODOO_USERNAME and ODOO_API_KEY",
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-03-05T16:19:46Z",
+      "correlation_id": "25aca27d-6298-4e69-93e0-b1e419f81978",
+      "actor": "action_executor",
+      "action_type": "action_failed",
+      "target": "ODOO_INVOICE_TEMPLATE.md",
+      "result": "failure",
+      "parameters": {
+        "details": "Odoo authentication failed — check ODOO_USERNAME and ODOO_API_KEY",
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-03-05T16:20:07Z",
+      "correlation_id": "b7680298-b67e-4bcb-afa6-11787aacfbcf",
+      "actor": "watchdog",
+      "action_type": "watcher_crash",
+      "target": "WhatsApp",
+      "result": "failure",
+      "parameters": {
+        "restart_count": 3,
+        "max_restarts": 3,
+        "details": "Page.wait_for_selector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator(\"div[data-testid=\\\"chat-list\\\"], div[aria-label=\\\"Chat list\\\"], #pane-side, div[role=\\\"listitem\\\"], div[role=\\\"row\\\""
+      }
+    },
+    {
+      "timestamp": "2026-03-05T16:20:07Z",
+      "correlation_id": "a1e0c26b-21d5-496d-aee3-8d2da0f61ddb",
+      "actor": "watchdog",
+      "action_type": "watcher_failed",
+      "target": "WhatsApp",
+      "result": "failure",
+      "parameters": {
+        "restart_count": 3,
+        "max_restarts": 3,
+        "details": "Max restarts (3) exceeded"
+      }
+    },
+    {
+      "timestamp": "2026-03-05T16:20:17Z",
+      "correlation_id": "5edc7dca-35a6-47d3-9e43-726f4820a829",
+      "actor": "action_executor",
+      "action_type": "action_failed",
+      "target": "ODOO_INVOICE_TEMPLATE.md",
+      "result": "failure",
+      "parameters": {
+        "details": "Odoo authentication failed — check ODOO_USERNAME and ODOO_API_KEY",
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-03-05T16:20:47Z",
+      "correlation_id": "039210de-da9f-4144-b5c4-668de60db6d6",
+      "actor": "action_executor",
+      "action_type": "action_failed",
+      "target": "ODOO_INVOICE_TEMPLATE.md",
+      "result": "failure",
+      "parameters": {
+        "details": "Odoo authentication failed — check ODOO_USERNAME and ODOO_API_KEY",
+        "dev_mode": false
+      }
+    },
+    {
+      "timestamp": "2026-03-05T16:21:04Z",
+      "correlation_id": "544b560c-38ce-496e-913c-ff3f449a011e",
+      "actor": "watchdog",
+      "action_type": "watcher_stop",
+      "target": "Gmail",
+      "result": "success",
+      "parameters": {
+        "restart_count": 0,
+        "max_restarts": 3,
+        "details": "Graceful shutdown"
+      }
+    },
+    {
+      "timestamp": "2026-03-05T16:21:04Z",
+      "correlation_id": "cfbc32a0-73b1-4e4f-b61b-fd3478485cb6",
+      "actor": "watchdog",
+      "action_type": "watcher_stop",
+      "target": "VaultAction",
+      "result": "success",
+      "parameters": {
+        "restart_count": 0,
+        "max_restarts": 3,
+        "details": "Graceful shutdown"
+      }
+    },
+    {
+      "timestamp": "2026-03-05T16:21:04Z",
+      "correlation_id": "94ec7d2c-37f2-4d3c-97d9-c7c0ff0ea3c2",
+      "actor": "watchdog",
+      "action_type": "watcher_stop",
+      "target": "LinkedIn",
+      "result": "success",
+      "parameters": {
+        "restart_count": 0,
+        "max_restarts": 3,
+        "details": "Graceful shutdown"
+      }
+    },
+    {
+      "timestamp": "2026-03-05T16:21:04Z",
+      "correlation_id": "112e38e3-6054-4ef3-a399-1d88492989dc",
+      "actor": "watchdog",
+      "action_type": "watcher_stop",
+      "target": "Facebook",
+      "result": "success",
+      "parameters": {
+        "restart_count": 0,
+        "max_restarts": 3,
+        "details": "Graceful shutdown"
+      }
+    },
+    {
+      "timestamp": "2026-03-05T16:21:04Z",
+      "correlation_id": "39adf94c-15c1-4750-87ea-ef6d76b3d4e4",
+      "actor": "watchdog",
+      "action_type": "watcher_stop",
+      "target": "Instagram",
+      "result": "success",
+      "parameters": {
+        "restart_count": 0,
+        "max_restarts": 3,
+        "details": "Graceful shutdown"
+      }
+    },
+    {
+      "timestamp": "2026-03-05T16:21:04Z",
+      "correlation_id": "1a254118-0a70-4109-ab08-14d98133c6f8",
+      "actor": "watchdog",
+      "action_type": "watcher_stop",
+      "target": "Twitter",
+      "result": "success",
+      "parameters": {
+        "restart_count": 0,
+        "max_restarts": 3,
+        "details": "Graceful shutdown"
+      }
+    },
+    {
+      "timestamp": "2026-03-05T16:21:04Z",
+      "correlation_id": "c314987a-0899-490f-86d5-4cf6d7708c80",
+      "actor": "orchestrator",
+      "action_type": "orchestrator_stop",
+      "target": "orchestrator",
+      "result": "success",
+      "parameters": {
+        "details": "Graceful shutdown",
+        "dev_mode": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "date": "2026-02-20",
+  "entries": [
+    {
+      "timestamp": "2026-02-20T14:25:10Z",
+      "correlation_id": "b75f9051-7d8c-456d-93b0-628469069840",
+      "actor": "linkedin_watcher",
+      "action_type": "error",
+      "target": "linkedin",
+      "error": "session_login_required",
+      "details": {
+        "consecutive_errors": 0,
+        "dev_mode": false
+      },
+      "result": "failure"
+    },
+    {
+      "timestamp": "2026-02-20T14:25:25Z",
+      "correlation_id": "e0741027-d9d7-4231-bc1a-d91194bf4ed4",
+      "actor": "linkedin_watcher",
+      "action_type": "error",
+      "target": "linkedin",
+      "error": "session_login_required",
+      "details": {
+        "consecutive_errors": 0,
+        "dev_mode": false
+      },
+      "result": "failure"
+    },
+    {
+      "timestamp": "2026-02-20T14:30:25Z",
+      "correlation_id": "2f31e81c-85f0-428b-a6ad-1d7ddaf63c7f",
+      "actor": "linkedin_watcher",
+      "action_type": "error",
+      "target": "linkedin",
+      "error": "scan_failed",
+      "details": {
+        "consecutive_errors": 1,
+        "dev_mode": false
+      },
+      "result": "failure"
+    },
+    {
+      "timestamp": "2026-02-20T14:46:16Z",
+      "correlation_id": "b492a583-8b6d-4a79-b3fa-ed8f46384b08",
+      "actor": "linkedin_watcher",
+      "action_type": "error",
+      "target": "linkedin",
+      "error": "session_login_required",
+      "details": {
+        "consecutive_errors": 0,
+        "dev_mode": false
+      },
+      "result": "failure"
+    },
+    {
+      "timestamp": "2026-02-20T14:46:28Z",
+      "correlation_id": "95996a2b-d93a-416c-a1da-1631d7edabfc",
+      "actor": "linkedin_watcher",
+      "action_type": "error",
+      "target": "linkedin",
+      "error": "session_login_required",
+      "details": {
+        "consecutive_errors": 0,
+        "dev_mode": false
+      },
+      "result": "failure"
+    },
+    {
+      "timestamp": "2026-02-20T14:48:28Z",
+      "correlation_id": "9f4869e9-d7d2-4bb6-91c8-a199ba95dc5c",
+      "actor": "whatsapp_watcher",
+      "action_type": "error",
+      "target": "whatsapp_web",
+      "error": "scan_failed",
+      "details": {
+        "consecutive_errors": 1,
+        "dev_mode": false
+      },
+      "result": "failure"
+    },
+    {
+      "timestamp": "2026-02-20T14:51:30Z",
+      "correlation_id": "18d832b1-ffd2-4828-a098-21fe6225e4f8",
+      "actor": "whatsapp_watcher",
+      "action_type": "error",
+      "target": "whatsapp_web",
+      "error": "scan_failed",
+      "details": {
+        "consecutive_errors": 1,
+        "dev_mode": false
+      },
+      "result": "failure"
+    },
+    {
+      "timestamp": "2026-02-20T14:52:00Z",
+      "correlation_id": "16efa89e-de2c-43f3-ad5c-64d4baa4f13d",
+      "actor": "whatsapp_watcher",
+      "action_type": "error",
+      "target": "whatsapp_web",
+      "error": "scan_failed",
+      "details": {
+        "consecutive_errors": 2,
+        "dev_mode": false
+      },
+      "result": "failure"
+    }
+  ]
+}

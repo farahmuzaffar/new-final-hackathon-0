@@ -1,0 +1,96 @@
+{
+  "date": "2026-03-05",
+  "entries": [
+    {
+      "timestamp": "2026-03-05T16:18:16Z",
+      "correlation_id": "536df632-458e-43c1-a17c-224c8173c643",
+      "actor": "gmail_watcher",
+      "action_type": "error",
+      "target": "gmail_api",
+      "error": "fetch_failed",
+      "details": {
+        "consecutive_errors": 1,
+        "dev_mode": false
+      },
+      "result": "failure"
+    },
+    {
+      "timestamp": "2026-03-05T16:18:54Z",
+      "correlation_id": "57bfb699-c0c6-4944-af14-51a9441a07c5",
+      "actor": "twitter_watcher",
+      "action_type": "error",
+      "target": "twitter",
+      "error": "session_login_required",
+      "details": {
+        "consecutive_errors": 0,
+        "dev_mode": false
+      },
+      "result": "failure"
+    },
+    {
+      "timestamp": "2026-03-05T16:18:54Z",
+      "correlation_id": "281088c8-b709-430c-a5c5-2ab044478238",
+      "actor": "twitter_watcher",
+      "action_type": "error",
+      "target": "twitter",
+      "error": "scan_failed",
+      "details": {
+        "consecutive_errors": 1,
+        "dev_mode": false
+      },
+      "result": "failure"
+    },
+    {
+      "timestamp": "2026-03-05T16:18:56Z",
+      "correlation_id": "cb58502b-cab6-46f6-8198-348b4c0bb090",
+      "actor": "linkedin_watcher",
+      "action_type": "error",
+      "target": "linkedin",
+      "error": "scan_failed",
+      "details": {
+        "consecutive_errors": 1,
+        "dev_mode": false
+      },
+      "result": "failure"
+    },
+    {
+      "timestamp": "2026-03-05T16:19:12Z",
+      "correlation_id": "24466e74-d20e-4404-bd71-89bd116aa94c",
+      "actor": "instagram_watcher",
+      "action_type": "error",
+      "target": "instagram",
+      "error": "dms_session_login_required",
+      "details": {
+        "consecutive_errors": 0,
+        "dev_mode": false
+      },
+      "result": "failure"
+    },
+    {
+      "timestamp": "2026-03-05T16:20:17Z",
+      "correlation_id": "8c04a600-77f5-4d9c-8b69-a96ef23a1dda",
+      "actor": "gmail_watcher",
+      "action_type": "error",
+      "target": "gmail_api",
+      "error": "fetch_failed",
+      "details": {
+        "consecutive_errors": 2,
+        "dev_mode": false
+      },
+      "result": "failure"
+    },
+    {
+      "timestamp": "2026-03-05T16:20:44Z",
+      "correlation_id": "ad3bfa11-f586-4c61-81b6-a0b9722fb25a",
+      "actor": "instagram_watcher",
+      "action_type": "error",
+      "target": "instagram",
+      "error": "dms_session_login_required",
+      "details": {
+        "consecutive_errors": 0,
+        "dev_mode": false
+      },
+      "result": "failure"
+    }
+  ]
+}
